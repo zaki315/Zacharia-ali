@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NovaTech – Contact Us</title>
+  <link rel="stylesheet" href="format.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">Nova<span>Tech</span></div>
+    <nav class="site-nav">
+      <a href="../index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a href="registration.html">Register</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <h1>Get In <span>Touch</span></h1>
+    <p>We'd love to hear from you. Send us a message and we'll respond within 24 hours.</p>
+  </section>
+
+  <div class="contact-layout">
+
+    <div class="contact-info">
+      <h2>Let's Talk</h2>
+      <p>Whether you have a question about our services, pricing, or just want to say hello — our team is ready to answer all your questions.</p>
+
+      <div class="contact-detail">
+        <div class="contact-icon">📞</div>
+        <div>
+          <h4>Phone</h4>
+          <p>+252 61 234 5678</p>
+          <p>+971 4 567 8900</p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-icon">📧</div>
+        <div>
+          <h4>Email</h4>
+          <p>hello@novatech.io</p>
+          <p>support@novatech.io</p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-icon">📍</div>
+        <div>
+          <h4>Head Office</h4>
+          <p>Maka Al-Mukarama Road, KM5</p>
+          <p>Mogadishu, Somalia</p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-icon">⏰</div>
+        <div>
+          <h4>Working Hours</h4>
+          <p>Monday – Friday: 8:00am – 6:00pm</p>
+          <p>Saturday: 9:00am – 1:00pm</p>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" class="social-btn">🐦 Twitter</a>
+          <a href="#" class="social-btn">💼 LinkedIn</a>
+          <a href="#" class="social-btn">📸 Instagram</a>
+          <a href="#" class="social-btn">👥 Facebook</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form-box">
+      <h3>📩 Send Us a Message</h3>
+
+      <form action="#" method="POST">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="contactFirst">First Name <span style="color:red">*</span></label>
+            <input type="text" id="contactFirst" name="firstName" placeholder="Your first name" required />
+          </div>
+          <div class="form-group">
+            <label for="contactLast">Last Name <span style="color:red">*</span></label>
+            <input type="text" id="contactLast" name="lastName" placeholder="Your last name" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contactEmail">Email Address <span style="color:red">*</span></label>
+          <input type="email" id="contactEmail" name="email" placeholder="your@email.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="contactPhone">Phone Number</label>
+          <input type="tel" id="contactPhone" name="phone" placeholder="+252 61 000 0000" />
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject <span style="color:red">*</span></label>
+          <select id="subject" name="subject" required>
+            <option value="">-- Select a subject --</option>
+            <option value="general">General Inquiry</option>
+            <option value="services">Services & Pricing</option>
+            <option value="support">Technical Support</option>
+            <option value="partnership">Partnership Opportunity</option>
+            <option value="careers">Careers & Jobs</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Request Priority</label>
+          <div class="radio-group radio-inline">
+            <label><input type="radio" name="priority" value="low" /> 🟢 Low</label>
+            <label><input type="radio" name="priority" value="medium" checked /> 🟡 Medium</label>
+            <label><input type="radio" name="priority" value="high" /> 🔴 High</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contactMessage">Your Message <span style="color:red">*</span></label>
+          <textarea id="contactMessage" name="message" rows="5"
+                    placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="attachment">Attach a File (optional)</label>
+          <input type="file" id="attachment" name="attachment" class="file-input"
+                 accept=".pdf,.doc,.docx,.png,.jpg" />
+          <small style="color:var(--text-light); font-size:0.78rem;">Accepted: PDF, Word, Images — Max 5MB</small>
+        </div>
+
+        <div class="form-group">
+          <label>Preferred Contact Method</label>
+          <div class="checkbox-group checkbox-inline">
+            <label><input type="checkbox" name="contactMethod" value="email" checked /> Email</label>
+            <label><input type="checkbox" name="contactMethod" value="phone" /> Phone</label>
+            <label><input type="checkbox" name="contactMethod" value="whatsapp" /> WhatsApp</label>
+          </div>
+        </div>
+
+        <input type="hidden" name="page" value="contact" />
+        <button type="submit" class="form-submit">✉️ Send Message</button>
+
+        <p style="text-align:center; font-size:0.8rem; color:var(--text-light); margin-top:14px;">
+          🔒 Your information is safe with us. We never share your data.
+        </p>
+
+      </form>
+    </div>
+
+  </div>
+
+  <div class="map-section">
+    <div class="map-placeholder">
+      <p>🗺️ NovaTech HQ — Maka Al-Mukarama Road, KM5, Mogadishu, Somalia</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>©️ 2025 NovaTech Inc. — All Rights Reserved</p>
+    <p>Built with ❤️ by the NovaTech Team</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NovaTech – Register</title>
+  <link rel="stylesheet" href="format.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">Nova<span>Tech</span></div>
+    <nav class="site-nav">
+      <a href="../index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a href="registration.html" class="active">Register</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <h1>Create Your <span>Account</span></h1>
+    <p>Join thousands of businesses already using NovaTech services.</p>
+  </section>
+
+  <div class="form-page">
+    <div class="form-container">
+
+      <h2>Registration Form</h2>
+      <p class="form-desc">Please fill in all fields carefully. Fields marked with <span style="color:red">*</span> are required.</p>
+
+      <form action="#" method="POST">
+
+        <div class="form-section-title">👤 Personal Information</div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name <span style="color:red">*</span></label>
+            <input type="text" id="firstName" name="firstName" placeholder="e.g. Ahmed" required />
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name <span style="color:red">*</span></label>
+            <input type="text" id="lastName" name="lastName" placeholder="e.g. Hassan" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address <span style="color:red">*</span></label>
+          <input type="email" id="email" name="email" placeholder="example@email.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+252 61 234 5678" />
+        </div>
+
+        <div class="form-group">
+          <label for="dob">Date of Birth <span style="color:red">*</span></label>
+          <input type="date" id="dob" name="dob" required />
+        </div>
+
+        <div class="form-group">
+          <label>Gender <span style="color:red">*</span></label>
+          <div class="radio-group">
+            <label><input type="radio" name="gender" value="male" required /> Male</label>
+            <label><input type="radio" name="gender" value="female" /> Female</label>
+            <label><input type="radio" name="gender" value="other" /> Prefer not to say</label>
+          </div>
+        </div>
+
+        <div class="form-divider"></div>
+        <div class="form-section-title">🔐 Account Details</div>
+
+        <div class="form-group">
+          <label for="username">Username <span style="color:red">*</span></label>
+          <input type="text" id="username" name="username" placeholder="Choose a username" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="password">Password <span style="color:red">*</span></label>
+            <input type="password" id="password" name="password" placeholder="Min. 8 characters" required />
+          </div>
+          <div class="form-group">
+            <label for="confirmPassword">Confirm Password <span style="color:red">*</span></label>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Repeat password" required />
+          </div>
+        </div>
+
+        <div class="form-divider"></div>
+        <div class="form-section-title">🏢 Business Information</div>
+
+        <div class="form-group">
+          <label for="company">Company Name</label>
+          <input type="text" id="company" name="company" placeholder="Your company (optional)" />
+        </div>
+
+        <div class="form-group">
+          <label for="country">Country <span style="color:red">*</span></label>
+          <select id="country" name="country" required>
+            <option value="">-- Select your country --</option>
+            <option value="SO">Somalia</option>
+            <option value="AE">United Arab Emirates</option>
+            <option value="GB">United Kingdom</option>
+            <option value="US">United States</option>
+            <option value="KE">Kenya</option>
+            <option value="ET">Ethiopia</option>
+            <option value="SA">Saudi Arabia</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="plan">Service Plan <span style="color:red">*</span></label>
+          <select id="plan" name="plan" required>
+            <option value="">-- Choose a plan --</option>
+            <option value="basic">Basic — Free</option>
+            <option value="starter">Starter — $19/month</option>
+            <option value="pro">Pro — $49/month</option>
+            <option value="enterprise">Enterprise — Custom Pricing</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Services You're Interested In</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="services" value="web" /> Web Development</label>
+            <label><input type="checkbox" name="services" value="mobile" /> Mobile App Development</label>
+            <label><input type="checkbox" name="services" value="cloud" /> Cloud Solutions</label>
+            <label><input type="checkbox" name="services" value="ai" /> AI Integration</label>
+            <label><input type="checkbox" name="services" value="design" /> UI/UX Design</label>
+          </div>
+        </div>
+
+        <div class="form-divider"></div>
+        <div class="form-section-title">📝 Additional Information</div>
+
+        <div class="form-group">
+          <label for="website">Your Website (if any)</label>
+          <input type="url" id="website" name="website" placeholder="https://yourwebsite.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="profilePic">Profile Picture</label>
+          <input type="file" id="profilePic" name="profilePic" accept="image/*" class="file-input" />
+        </div>
+
+        <div class="form-group">
+          <label for="source">How did you hear about us?</label>
+          <select id="source" name="source">
+            <option value="">-- Select --</option>
+            <option value="google">Google Search</option>
+            <option value="social">Social Media</option>
+            <option value="friend">Friend / Colleague</option>
+            <option value="event">Event / Conference</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Tell Us About Your Project</label>
+          <textarea id="message" name="message" placeholder="Briefly describe what you are looking to build..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="budget">Estimated Budget: <span id="budgetValue">$5,000</span></label>
+          <input type="range" id="budget" name="budget" min="1000" max="50000" step="1000" value="5000"
+                 oninput="document.getElementById('budgetValue').textContent = '$' + Number(this.value).toLocaleString()" />
+          <div class="range-labels">
+            <span>$1,000</span><span>$50,000</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="checkbox-group">
+            <label>
+              <input type="checkbox" name="terms" required />
+              I agree to the <a href="#" style="color:var(--primary)">Terms & Conditions</a>
+              and <a href="#" style="color:var(--primary)">Privacy Policy</a>
+              <span style="color:red"> *</span>
+            </label>
+            <label>
+              <input type="checkbox" name="newsletter" />
+              Subscribe to our newsletter
+            </label>
+          </div>
+        </div>
+
+        <input type="hidden" name="formVersion" value="2025-v1" />
+        <button type="submit" class="form-submit">🚀 Create My Account</button>
+
+        <p class="form-login-link">
+          Already have an account? <a href="#" style="color:var(--primary); font-weight:600">Sign In</a>
+        </p>
+
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>©️ 2025 NovaTech Inc. — All Rights Reserved</p>
+    <p>Built with ❤️ by the NovaTech Team</p>
+  </footer>
+
+</body>
+</html>
